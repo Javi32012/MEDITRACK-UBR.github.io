@@ -1,0 +1,1 @@
+curl -v -X POST -F "expediente=9999/2025" -F "nombre=Test" -F "apellido=Test" -F "sexo=M" -F "localidad=Local" -F "fecha_de_nacimiento=2000-01-01" http://localhost/residencia/recepcion/php/insertar_pacientes.php
